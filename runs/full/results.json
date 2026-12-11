@@ -1,0 +1,609 @@
+{
+  "paper": "arXiv:2611.06438",
+  "smoke_test": false,
+  "claim_card": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers",
+  "author_code": "https://github.com/maxliang114514/CoT-OOD/tree/813942379e366aa4b3136353daa642041ea9cd03",
+  "author_files_sha256": {
+    "train_1step.jsonl": "8627cad0a336cba6c008219dd1c1c944aecae2c506dbff10b672dd022d0d2e89",
+    "train_3step.jsonl": "21e07d041e9510bc8db33a31028e6241e882dcac848aa70028f1b06b489b2d00",
+    "test_3step.jsonl": "c30e36e9496023473cc1dd038e8a044dae7a431b7aef78e5c1a257d8c6c86d68",
+    "test_5step.jsonl": "6b66fbb301dc56754c230ce3262388f1aa4a4955b3c46a78236f438a7e90bc9d",
+    "test_7step.jsonl": "4bda186d7e9b8ab1d5fb3336e2e9210b1b2b00fd266176691a3d8eabcb0bd615",
+    "test_9step.jsonl": "5cfd9d87f70323312bde7d02e546bf6414cf57a260e3c13851efdb57b3b94584",
+    "prompt_cot_atom.txt": "85e5b7e9f0bc1d34e83b9672b8bfc17eff7c4274824a2bf835075c94b627d81d",
+    "prompt_nocot_atom.txt": "76daebdb80c3cfe067b364ac18ad01fdd6291e9b20819d3a2aef66144bea764e",
+    "gen_response_vllm.py": "5295fe8f7f417962254964625c65bba4286b71d417d024cd39305dacc5e43448"
+  },
+  "setup": {
+    "base_model": "Qwen/Qwen3-4B",
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "epochs": 3,
+    "batch_size": 8,
+    "learning_rate": 5e-05,
+    "warmup_steps": 100,
+    "schedule": "linear",
+    "max_seq_length": 1024,
+    "eval": "greedy, max 2048 new tokens, first 500 items per test file",
+    "runtime": "Modal Spindle multi-LoRA (Miles trainer, SGLang sampler)"
+  },
+  "paper_reported": {
+    "cot_3step": {
+      "3step": 99.33,
+      "5step": 95.73,
+      "7step": 88.87,
+      "9step": 79.27
+    },
+    "nocot_3step": {
+      "3step": 75.87,
+      "5step": 30.2,
+      "7step": 11.0,
+      "9step": 5.13
+    },
+    "cot_1step": {
+      "3step": 91.8
+    },
+    "nocot_1step": {
+      "3step": 10.93
+    }
+  },
+  "three_step_training": {
+    "cot_3step/released": {
+      "3step": {
+        "mean": 7.2,
+        "std": 0.28,
+        "seeds": [
+          7.6,
+          7.0,
+          7.0
+        ]
+      },
+      "5step": {
+        "mean": 4.13,
+        "std": 0.34,
+        "seeds": [
+          3.8,
+          4.0,
+          4.6
+        ]
+      },
+      "7step": {
+        "mean": 1.93,
+        "std": 0.25,
+        "seeds": [
+          2.0,
+          2.2,
+          1.6
+        ]
+      },
+      "9step": {
+        "mean": 0.0,
+        "std": 0.0,
+        "seeds": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "cot_3step/matched": {
+      "3step": {
+        "mean": 98.67,
+        "std": 0.09,
+        "seeds": [
+          98.6,
+          98.6,
+          98.8
+        ]
+      },
+      "5step": {
+        "mean": 93.4,
+        "std": 0.75,
+        "seeds": [
+          93.2,
+          94.4,
+          92.6
+        ]
+      },
+      "7step": {
+        "mean": 86.4,
+        "std": 1.56,
+        "seeds": [
+          87.6,
+          87.4,
+          84.2
+        ]
+      },
+      "9step": {
+        "mean": 56.47,
+        "std": 2.65,
+        "seeds": [
+          60.0,
+          55.8,
+          53.6
+        ]
+      }
+    },
+    "nocot_3step/released": {
+      "3step": {
+        "mean": 68.4,
+        "std": 1.28,
+        "seeds": [
+          66.6,
+          69.4,
+          69.2
+        ]
+      },
+      "5step": {
+        "mean": 27.0,
+        "std": 0.91,
+        "seeds": [
+          28.2,
+          26.8,
+          26.0
+        ]
+      },
+      "7step": {
+        "mean": 9.67,
+        "std": 0.62,
+        "seeds": [
+          10.2,
+          10.0,
+          8.8
+        ]
+      },
+      "9step": {
+        "mean": 3.0,
+        "std": 0.16,
+        "seeds": [
+          3.0,
+          2.8,
+          3.2
+        ]
+      }
+    }
+  },
+  "single_step_training": {
+    "cot_1step_3step": 73.4,
+    "nocot_1step_3step": 11.0
+  },
+  "claim_check": {
+    "gap_7step_points": 76.73,
+    "gap_9step_points": 53.47,
+    "falsification_rule": "falsified if the 3-step-trained CoT minus No-CoT gap at 7 or 9 steps is under 20 points, or CoT at 9 steps collapses to the No-CoT level",
+    "compared": "CoT arms with their CoT training prompt vs No-CoT arms with the released No-CoT prompt",
+    "verdict": "verified"
+  },
+  "arms": {
+    "cot_3step_s42": {
+      "sampler_path": "tinker://e93c3a2c0307684cf78048c1a689d2a2:train:0/sampler_weights/full-cot_3step_s42",
+      "train_examples": 1667,
+      "truncated_examples": 0,
+      "optimizer_steps": 627,
+      "scheduled_steps": 627,
+      "train_target_tokens": 2394870,
+      "train_seconds": 1369.6,
+      "eval": {
+        "released/3step": {
+          "correct": 38,
+          "total": 500,
+          "accuracy": 7.6,
+          "generated_tokens": 10731,
+          "seconds": 195.4
+        },
+        "released/5step": {
+          "correct": 19,
+          "total": 500,
+          "accuracy": 3.8,
+          "generated_tokens": 11387,
+          "seconds": 78.6
+        },
+        "released/7step": {
+          "correct": 10,
+          "total": 500,
+          "accuracy": 2.0,
+          "generated_tokens": 22906,
+          "seconds": 56.0
+        },
+        "released/9step": {
+          "correct": 0,
+          "total": 500,
+          "accuracy": 0.0,
+          "generated_tokens": 31361,
+          "seconds": 61.7
+        },
+        "matched/3step": {
+          "correct": 493,
+          "total": 500,
+          "accuracy": 98.6,
+          "generated_tokens": 78034,
+          "seconds": 40.0
+        },
+        "matched/5step": {
+          "correct": 466,
+          "total": 500,
+          "accuracy": 93.2,
+          "generated_tokens": 143701,
+          "seconds": 85.1
+        },
+        "matched/7step": {
+          "correct": 438,
+          "total": 500,
+          "accuracy": 87.6,
+          "generated_tokens": 217756,
+          "seconds": 85.8
+        },
+        "matched/9step": {
+          "correct": 300,
+          "total": 500,
+          "accuracy": 60.0,
+          "generated_tokens": 309199,
+          "seconds": 92.3
+        }
+      }
+    },
+    "cot_3step_s2026": {
+      "sampler_path": "tinker://5045ab3a81e29170c87fa000403e4413:train:0/sampler_weights/full-cot_3step_s2026",
+      "train_examples": 1667,
+      "truncated_examples": 0,
+      "optimizer_steps": 627,
+      "scheduled_steps": 627,
+      "train_target_tokens": 2394870,
+      "train_seconds": 1388.4,
+      "eval": {
+        "released/3step": {
+          "correct": 35,
+          "total": 500,
+          "accuracy": 7.0,
+          "generated_tokens": 14019,
+          "seconds": 186.3
+        },
+        "released/5step": {
+          "correct": 20,
+          "total": 500,
+          "accuracy": 4.0,
+          "generated_tokens": 8163,
+          "seconds": 73.5
+        },
+        "released/7step": {
+          "correct": 11,
+          "total": 500,
+          "accuracy": 2.2,
+          "generated_tokens": 13530,
+          "seconds": 61.2
+        },
+        "released/9step": {
+          "correct": 0,
+          "total": 500,
+          "accuracy": 0.0,
+          "generated_tokens": 24021,
+          "seconds": 60.4
+        },
+        "matched/3step": {
+          "correct": 493,
+          "total": 500,
+          "accuracy": 98.6,
+          "generated_tokens": 78038,
+          "seconds": 15.0
+        },
+        "matched/5step": {
+          "correct": 472,
+          "total": 500,
+          "accuracy": 94.4,
+          "generated_tokens": 145251,
+          "seconds": 67.1
+        },
+        "matched/7step": {
+          "correct": 437,
+          "total": 500,
+          "accuracy": 87.4,
+          "generated_tokens": 220299,
+          "seconds": 73.8
+        },
+        "matched/9step": {
+          "correct": 279,
+          "total": 500,
+          "accuracy": 55.8,
+          "generated_tokens": 309103,
+          "seconds": 94.0
+        }
+      }
+    },
+    "cot_3step_s12345": {
+      "sampler_path": "tinker://cb81502b5401c8f654e3d424f891725f:train:0/sampler_weights/full-cot_3step_s12345",
+      "train_examples": 1667,
+      "truncated_examples": 0,
+      "optimizer_steps": 627,
+      "scheduled_steps": 627,
+      "train_target_tokens": 2394870,
+      "train_seconds": 1392.2,
+      "eval": {
+        "released/3step": {
+          "correct": 35,
+          "total": 500,
+          "accuracy": 7.0,
+          "generated_tokens": 14161,
+          "seconds": 190.9
+        },
+        "released/5step": {
+          "correct": 23,
+          "total": 500,
+          "accuracy": 4.6,
+          "generated_tokens": 11111,
+          "seconds": 75.8
+        },
+        "released/7step": {
+          "correct": 8,
+          "total": 500,
+          "accuracy": 1.6,
+          "generated_tokens": 32446,
+          "seconds": 59.3
+        },
+        "released/9step": {
+          "correct": 0,
+          "total": 500,
+          "accuracy": 0.0,
+          "generated_tokens": 49605,
+          "seconds": 60.7
+        },
+        "matched/3step": {
+          "correct": 494,
+          "total": 500,
+          "accuracy": 98.8,
+          "generated_tokens": 78032,
+          "seconds": 34.2
+        },
+        "matched/5step": {
+          "correct": 463,
+          "total": 500,
+          "accuracy": 92.6,
+          "generated_tokens": 145199,
+          "seconds": 80.0
+        },
+        "matched/7step": {
+          "correct": 421,
+          "total": 500,
+          "accuracy": 84.2,
+          "generated_tokens": 217272,
+          "seconds": 80.0
+        },
+        "matched/9step": {
+          "correct": 268,
+          "total": 500,
+          "accuracy": 53.6,
+          "generated_tokens": 305547,
+          "seconds": 80.9
+        }
+      }
+    },
+    "nocot_3step_s42": {
+      "sampler_path": "tinker://41e6d9b34e3f38d905f38551baa57cbd:train:0/sampler_weights/full-nocot_3step_s42",
+      "train_examples": 1667,
+      "truncated_examples": 0,
+      "optimizer_steps": 627,
+      "scheduled_steps": 627,
+      "train_target_tokens": 779988,
+      "train_seconds": 1379.0,
+      "eval": {
+        "released/3step": {
+          "correct": 333,
+          "total": 500,
+          "accuracy": 66.6,
+          "generated_tokens": 8207,
+          "seconds": 171.7
+        },
+        "released/5step": {
+          "correct": 141,
+          "total": 500,
+          "accuracy": 28.2,
+          "generated_tokens": 6591,
+          "seconds": 38.8
+        },
+        "released/7step": {
+          "correct": 51,
+          "total": 500,
+          "accuracy": 10.2,
+          "generated_tokens": 16870,
+          "seconds": 76.6
+        },
+        "released/9step": {
+          "correct": 15,
+          "total": 500,
+          "accuracy": 3.0,
+          "generated_tokens": 13538,
+          "seconds": 73.1
+        }
+      }
+    },
+    "nocot_3step_s2026": {
+      "sampler_path": "tinker://6f88b9abed4a7860854136e41d265321:train:0/sampler_weights/full-nocot_3step_s2026",
+      "train_examples": 1667,
+      "truncated_examples": 0,
+      "optimizer_steps": 627,
+      "scheduled_steps": 627,
+      "train_target_tokens": 779988,
+      "train_seconds": 1371.3,
+      "eval": {
+        "released/3step": {
+          "correct": 347,
+          "total": 500,
+          "accuracy": 69.4,
+          "generated_tokens": 6210,
+          "seconds": 189.4
+        },
+        "released/5step": {
+          "correct": 134,
+          "total": 500,
+          "accuracy": 26.8,
+          "generated_tokens": 6683,
+          "seconds": 42.9
+        },
+        "released/7step": {
+          "correct": 50,
+          "total": 500,
+          "accuracy": 10.0,
+          "generated_tokens": 12934,
+          "seconds": 68.6
+        },
+        "released/9step": {
+          "correct": 14,
+          "total": 500,
+          "accuracy": 2.8,
+          "generated_tokens": 17485,
+          "seconds": 68.7
+        }
+      }
+    },
+    "nocot_3step_s12345": {
+      "sampler_path": "tinker://96218cbef95fa9ab194b090a00dc5758:train:0/sampler_weights/full-nocot_3step_s12345",
+      "train_examples": 1667,
+      "truncated_examples": 0,
+      "optimizer_steps": 627,
+      "scheduled_steps": 627,
+      "train_target_tokens": 779988,
+      "train_seconds": 1379.7,
+      "eval": {
+        "released/3step": {
+          "correct": 346,
+          "total": 500,
+          "accuracy": 69.2,
+          "generated_tokens": 6216,
+          "seconds": 153.2
+        },
+        "released/5step": {
+          "correct": 130,
+          "total": 500,
+          "accuracy": 26.0,
+          "generated_tokens": 8637,
+          "seconds": 81.8
+        },
+        "released/7step": {
+          "correct": 44,
+          "total": 500,
+          "accuracy": 8.8,
+          "generated_tokens": 8724,
+          "seconds": 72.5
+        },
+        "released/9step": {
+          "correct": 16,
+          "total": 500,
+          "accuracy": 3.2,
+          "generated_tokens": 7230,
+          "seconds": 43.8
+        }
+      }
+    },
+    "cot_1step_s42": {
+      "sampler_path": "tinker://bfd6876f4ed8dbec04e14617ab4e6dcf:train:0/sampler_weights/full-cot_1step_s42",
+      "train_examples": 5000,
+      "truncated_examples": 0,
+      "optimizer_steps": 1875,
+      "scheduled_steps": 1875,
+      "train_target_tokens": 5467104,
+      "train_seconds": 2516.7,
+      "eval": {
+        "released/3step": {
+          "correct": 28,
+          "total": 500,
+          "accuracy": 5.6,
+          "generated_tokens": 59179,
+          "seconds": 182.8
+        },
+        "released/5step": {
+          "correct": 11,
+          "total": 500,
+          "accuracy": 2.2,
+          "generated_tokens": 96774,
+          "seconds": 44.0
+        },
+        "released/7step": {
+          "correct": 31,
+          "total": 500,
+          "accuracy": 6.2,
+          "generated_tokens": 129335,
+          "seconds": 56.7
+        },
+        "released/9step": {
+          "correct": 19,
+          "total": 500,
+          "accuracy": 3.8,
+          "generated_tokens": 154652,
+          "seconds": 57.4
+        },
+        "matched/3step": {
+          "correct": 367,
+          "total": 500,
+          "accuracy": 73.4,
+          "generated_tokens": 78316,
+          "seconds": 43.1
+        },
+        "matched/5step": {
+          "correct": 245,
+          "total": 500,
+          "accuracy": 49.0,
+          "generated_tokens": 142979,
+          "seconds": 28.2
+        },
+        "matched/7step": {
+          "correct": 158,
+          "total": 500,
+          "accuracy": 31.6,
+          "generated_tokens": 220289,
+          "seconds": 61.1
+        },
+        "matched/9step": {
+          "correct": 88,
+          "total": 500,
+          "accuracy": 17.6,
+          "generated_tokens": 310755,
+          "seconds": 82.9
+        }
+      }
+    },
+    "nocot_1step_s42": {
+      "sampler_path": "tinker://e0885a561a5c1eb5284d0718350abb92:train:0/sampler_weights/full-nocot_1step_s42",
+      "train_examples": 5000,
+      "truncated_examples": 0,
+      "optimizer_steps": 1875,
+      "scheduled_steps": 1875,
+      "train_target_tokens": 2223552,
+      "train_seconds": 2526.0,
+      "eval": {
+        "released/3step": {
+          "correct": 55,
+          "total": 500,
+          "accuracy": 11.0,
+          "generated_tokens": 5525,
+          "seconds": 195.9
+        },
+        "released/5step": {
+          "correct": 36,
+          "total": 500,
+          "accuracy": 7.2,
+          "generated_tokens": 5363,
+          "seconds": 51.5
+        },
+        "released/7step": {
+          "correct": 9,
+          "total": 500,
+          "accuracy": 1.8,
+          "generated_tokens": 5320,
+          "seconds": 44.1
+        },
+        "released/9step": {
+          "correct": 4,
+          "total": 500,
+          "accuracy": 0.8,
+          "generated_tokens": 5664,
+          "seconds": 47.6
+        }
+      }
+    }
+  },
+  "timing": {
+    "started_unix": 1796982699.3968887,
+    "train_wall_seconds": 2526.8,
+    "eval_wall_seconds": 697.6,
+    "finished_unix": 1796985923.7774417
+  }
+}

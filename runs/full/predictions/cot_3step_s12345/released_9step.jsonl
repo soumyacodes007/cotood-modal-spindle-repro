@@ -1,0 +1,500 @@
+{"predict": "Final Answer: [βγβγβ]", "label": "ββεεδδααδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδγγεεδδγγ]", "label": "αδεδγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εβ]", "label": "εωβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βε]", "label": "εωωαγω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεγγ]", "label": "ωγγεεααγγω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεβ]", "label": "δαδγωβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "γβεα", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββββββ]", "label": "εεεεεεεεββββδδδδββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγββααδδ]", "label": "γβαδα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "ββββωωωωδδδδωωωωγγγγββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδεεγγ]", "label": "ωωδδββγγωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δωγγβ]", "label": "δωωγγααδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "ααααεεεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βγβ]", "label": "ααααδδδδωωωωββββγγγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεβε]", "label": "εεββωωωω", "correct": false, "stop_reason": "stop"}
+{"predict": "[αεγωαδ] → [αεγωαδ] → [αεγωαδ] → [αεγωαδ] → [αεγωαδ] → [αεγωαδ] → [αεγωαδ] → [αεγωαδ] → [αεγωαδ]", "label": "ωωββββγγγγββββεεεεδδδδωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εε]", "label": "ωωγγωωεεωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δωγ]", "label": "ωωωωωωωωδδδδδδδδααααααααγγγγγγγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεγεωβ]", "label": "ωγωβε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγβ]", "label": "γωαδγδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βγγβα]", "label": "αβγδγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[δαωαδω] → [δαωαδω] → [δαωαδω] → [δαωαδω] → [δαωαδω] → [δαωαδω] → [δαωαδω] → [δαωαδω] → [δαωαδω]", "label": "αδωδαω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδγγββδδωωδδ]", "label": "δωδβδγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[εβωεαω] → [εβωεαω] → [εβωεαω] → [εβωεαω] → [εβωεαω] → [εβωεαω] → [εβωεαω] → [εβωεαω] → [εβωεαω]", "label": "εεωωααεεωωββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αγεωγ]", "label": "βδεωδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββεεγγδδδδββββεεγγδδδδββββεεγγδδδδββββ]", "label": "αγδαω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεεεεε]", "label": "δωδβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββββ]", "label": "ββββββββωωωωεεεεαααα", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββωδδ] → [βωδδβ] → [ωδδββ] → [ωωδδββ] → [ωδββωδ] → [ωδββωδ] → [ωδββωδ] → [ωδββωδ] → [ωδββωδ] → [ωδββωδ]", "label": "αεγα", "correct": false, "stop_reason": "stop"}
+{"predict": "[αδαωε] → [αδαωε] → [αδαωε] → [αδαωε] → [αδαωε] → [αδαωε] → [αδαωε] → [αδαωε] → [αδαωε]", "label": "ββββγγγγββββεεεεωωωωββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδγγγγ]", "label": "δδδεεεεδδδδγγγγδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββεεδδββγγ]", "label": "εεεεδδδδββββγγγγββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεεεββ]", "label": "εαγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[αδεγβω]", "label": "εδβωγδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δωωβδω]", "label": "εγγααεεγγε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγεε]", "label": "ωεδβε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγεεααααωω]", "label": "ααεεββγγωω", "correct": false, "stop_reason": "stop"}
+{"predict": "[εεααββ]", "label": "γωεδα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αααααα]", "label": "ωαα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεγγε]", "label": "δδββεεεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεγβ]", "label": "αδγωδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγαδω] → [δγαδωδγαδω] → [δγαδωδγαδω] → [γδβγεγδβγε] → [γδβγεγδβγε] → [δβγεγδβγεδ] → [βγεγδβγεδβ] → [γεγδβγεδβγ] → [δγδβγεδβγδ]", "label": "γαδωδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[βδεωβ]", "label": "ααεεωωγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αβγδα]", "label": "αγαβδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ε]", "label": "δεεααββεεδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγββγγββδδ]", "label": "ββγγγγββββγγγγββββδδδδββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "ααααωωωωδδδδββββεεεε", "correct": false, "stop_reason": "stop"}
+{"predict": "[δωδεε] → [γεγωω] → [γγεεωωωω] → [γεω] → [γγεεωω] → [γεω] → [γγεεωω] → [γεω] → [εωγ] → [ωεγ]", "label": "εδδωωδδε", "correct": false, "stop_reason": "stop"}
+{"predict": "[εαβγβε] → [αεβγβα] → [αεβγβα] → [αεβγβα] → [αεβγβα] → [αεβγβα] → [ααεεββγγββαα] → [ααεεββγγββαα] → [ααεεββγγββαα]", "label": "ωβεβγα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δαβα]", "label": "βαβγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββωωδδδδδδ]", "label": "αεγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααββααδδααβ", "label": "γββααββγγγ", "correct": false, "stop_reason": "length"}
+{"predict": "Final Answer: [γγγγγγεεββββββ]", "label": "γεβγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεωε]", "label": "ααωωεεδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεααββγγ]", "label": "ααααααααδδδδδδδδδδδδδδδδββββββββωωωωωωωωεεεεεεεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββ]", "label": "δβδβα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββ]", "label": "αωωααδδεεα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ααδδεεββωω]", "label": "δεβωαα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βε]", "label": "γγααεεγγωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βββββ]", "label": "αααααααγγγγγγγγββββββββωωωωωωωωββββββββα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεγγααωω]", "label": "αγεω", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββββγγδδδδγγ]", "label": "εαγδγε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγεγωγ]", "label": "γγγγωωωωγγγγεεεεδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βγδωωδ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δωωδβγ] → [δ", "label": "δωδγβ", "correct": false, "stop_reason": "length"}
+{"predict": "Final Answer: [ββββββ]", "label": "αεεααεεα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεωβαδ]", "label": "ββββωωωωααααδδδδεεεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βγαεβ]", "label": "βδαω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βαβγγω]", "label": "αβδε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "ωγεβω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεεεεε]", "label": "εδεωβα", "correct": false, "stop_reason": "stop"}
+{"predict": "[εωβδγδ]", "label": "εεααγγδδωωγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αβγδε]", "label": "βδεβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ααββγγδδ]", "label": "δδδδααααωωωωγγγγωωωωδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[βββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββ", "label": "εεωωωωββββεε", "correct": false, "stop_reason": "length"}
+{"predict": "Final Answer: [δδγγββεε]", "label": "ωωααδδγγδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββββββββ]", "label": "γεεββωωγγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββααε]", "label": "αεεββεεωωα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγδεω] → Reverse → [ωεδγδ] → Reverse → [δγδεω] → Deduplicate → [δγδεω] → Rotate → [γδεωδ] → Substitute → [αββγβ] → Substitute → [βααδα] → Deduplicate → [βααδα] → Substitute → [αββγβ]", "label": "γδεωδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "δβω", "correct": false, "stop_reason": "stop"}
+{"predict": "[βεβωεβ]", "label": "ββββααααεεεεββββεεεεωωωω", "correct": false, "stop_reason": "stop"}
+{"predict": "[β]", "label": "δδββδδωωγγδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββ]", "label": "δδδδωωωωεεεεββββωωωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεγωεω] → [ωεγγεε] → [εωγγεε] → [εωγγεε] → [ωγγεεε] → [ωγγεεεω] → [γγεεεωγ] → [γγεεεωγγ] → [γεωγ] → [γεωγ]", "label": "εωγεωε", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββγγγγ]", "label": "ααεεδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[αωαδεε]", "label": "βωγωεβ", "correct": false, "stop_reason": "stop"}
+{"predict": "[εεωεε]", "label": "δδββγγεεγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[αβγβ]", "label": "ββααδδεε", "correct": false, "stop_reason": "stop"}
+{"predict": "[δδωωααγγββωω, αβγδεω, γωβγααδδωω, γγωωββααδδωω, εδγεβεωω, εεδδγγεεωω, εδγεβεωω, εδγεβεωω]", "label": "γεβδαε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεεεε]", "label": "γδδωωγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεββδδωωωω]", "label": "δβεω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βββββ]", "label": "δωβαβδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδγεγε]", "label": "δδδδδγγγγεεεεγγγγεεεεδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεδγα] → Substitute → [γωγεβ] → Duplicate → [γγωωγγεεββ] → Reverse → [ββεεγγωωγγ] → Deduplicate → [ββεεγγωωγγ] → Reverse → [γγωωγγεεββ] → Reverse → [ββεεγγωωγγ] → Deduplicate → [ββεεγγωωγγ] → Duplicate → [ββββεεεεγγγγωωωωγγγγ] → Rotate → [ββββεεεεγγγγωωωωγγγ]", "label": "βδδγγωωγγβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεβεβε]", "label": "γγββωωδδββωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεαγ]", "label": "δβωγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγβγωδγβγωδγβγωδγβγωδγβγω]", "label": "ωωγγββγγδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[βωαωωω]", "label": "ωαωβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεβεγ]", "label": "ωββδδωωγγω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδεεαα]", "label": "γγγγγγγγγγγγγγωωωωωωωωωωωωωωωωββββββββγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββααωωεεββααωωεεββααωωεεββ]", "label": "ααααααααωωωωωωωωεεεεεεεεββββββββββββββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδγγααββδδωω]", "label": "ααββδδωωγγαα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγβγβδ]", "label": "δεαδγδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεβαγ]", "label": "ωβαδβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβεδ]", "label": "δεεββεεδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγ]", "label": "γδαγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεεγβ]", "label": "ωβεδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγδβγα] → [αγβδδγ] → [αγβδδγ] → [βδγαγδ] → [βδγαγδβδγαγδ] → [δγαγδβδγαγδβδγαγδ] → [δγαγδβδγαγδβδγαγδ] → [δγαγδβδγαγδβδγαγδ] → [δγαγδβδγαγδβδγαγδ]", "label": "δγδβγα", "correct": false, "stop_reason": "stop"}
+{"predict": "[β]", "label": "ββωωββδδωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεγγεω]", "label": "ωδδωωεεω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εβγωε]", "label": "βγεωε", "correct": false, "stop_reason": "stop"}
+{"predict": "[εεεεεεγγγγγγγγγγγγ]", "label": "γαγεω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γωαγω] → Reverse → [ωγαωγ] → Substitute → [εδβεδ] → Deduplicate → [εδβεδ] → Deduplicate → [εδβεδ] → Substitute → [αγβαγ] → Reverse → [γαβγα] → Deduplicate → [γαβγα] → Substitute → [δβαδβ] → Duplicate → [δδββααδδββ]", "label": "δδεεββδδεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γβγβγ]", "label": "δβαδα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδβωα]", "label": "αγβε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δωγαωγ]", "label": "δεβγεδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δε]", "label": "αγαγε", "correct": false, "stop_reason": "stop"}
+{"predict": "[γγωωββδδββδδ] → [γγωωββδδββδδ] → [γωββδδββδδγ] → [ββδδββδδγγ] → [ββδδββδδγγ] → [βδβδβδγγ] → [βδβδβδγγ] → [γγβδβδβ] → [γβδβδβγ]", "label": "δγαε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αβγδεγ]", "label": "αωγδαγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββεεβ]", "label": "εεεεωωωωεεεεββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εε]", "label": "ωδεωε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδααββααββδδ]", "label": "βαβαδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβγωβ]", "label": "γωβδω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γγααγγδδεε]", "label": "ααααγγγγδδδδεεεεγγγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγδδ]", "label": "ωωωωωωδδδδδδδδγγγγγγγγββββββββεεεεεεεεωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εγεαωεγεαω]", "label": "ωεβωδω", "correct": false, "stop_reason": "stop"}
+{"predict": "[εδεδδε]", "label": "εεωωγγωωγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβγ]", "label": "ααααγγγγββββδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββ]", "label": "δεδγαβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγδδεδ]", "label": "γγγγγγγγββββββββδδδδδδδδεεεεεεεεδδδδδδδδωωωωωωωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεωαβα]", "label": "εεεεββββββββααααααααωωωωωωωωααααααααωωωωωωωωεεεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεγγδδ]", "label": "ωδγωδε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγγδωα]", "label": "αγδωαγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδεεεεββααββδδε", "label": "ααααααααωωωωωωωωγγγγγγγγββββββββαααααααα", "correct": false, "stop_reason": "length"}
+{"predict": "Final Answer: [βγγβγα]", "label": "γδαδβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδββααααεε]", "label": "γαβω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγ]", "label": "γγδδββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εαβε]", "label": "ββωωωωββββωωωωεεεεββ", "correct": false, "stop_reason": "stop"}
+{"predict": "[βαδαωω] → [αβγβεε] → [αβγβε] → [αβγβε] → [ααββγγββεε] → [αβγβε] → [αβγβε] → [εβγβαα] → [βεγβα]", "label": "εβγβα", "correct": false, "stop_reason": "stop"}
+{"predict": "[εγεωωδ] → [εγεωδ] → [εγεωδ] → [δωεγε] → [ωεδγβ] → [εδγβω] → [εεδδγγββω] → [ωββγγδδεε] → [βγγδδεεωβ]", "label": "εωωδδωωγγε", "correct": false, "stop_reason": "stop"}
+{"predict": "[αββγβα]", "label": "ββωωεεββγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγ]", "label": "εγδγα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ααββγγ]", "label": "ωγβγα", "correct": false, "stop_reason": "stop"}
+{"predict": "[δδωωββγγγγαα] → [δωβγγα] → [γδεεβγγα] → [γδεεβγγα] → [γδεεβγγα] → [γδεεβγγα] → [γδεεβγγα] → [αγγεεδγβ] → [αγγεεδγβ]", "label": "δαγβω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδγγεεδδγγ]", "label": "δγγδδεεααωωδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ωαγβω] → [ωαγβω] → [ωαγβω] → [ωαγβω] → [ωαγβω] → [ωαγβω] → [ωαγβω] → [ωαγβω] → [ωαγβω]", "label": "ωωααγγββωω", "correct": false, "stop_reason": "stop"}
+{"predict": "[βαεαγ]", "label": "δδββωωββαααα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγβγ]", "label": "βγαδγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεβ]", "label": "αβδε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββεεδδωω]", "label": "εεεεγγγγωωωωααααωωωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γγεεγγββββββ]", "label": "γεγβγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[δε]", "label": "εεδδεεδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βδδεε]", "label": "ωααααγγγγγγγγωωωωωωω", "correct": false, "stop_reason": "stop"}
+{"predict": "[βααββ] → [βααββ] → [βααββ] → [βααββ] → [βααββ] → [βααββ] → [βααββ] → [βααββ] → [βααββ]", "label": "ββδδββγγαα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγεε]", "label": "γβεδεα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβεβγ]", "label": "ωγβεδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "γβεβε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γεβγδγεβγδγεβγδγεβγδγεβγδγεβγδ]", "label": "εβγδγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδγγββεε]", "label": "ωωωωωωωωααααααααγγγγγγγγδδδδδδδδεεεεεεεεωωωωωωωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δωγαδω]", "label": "γββδδεεγγεεγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[εεεγγω]", "label": "ωγεγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδγγωωββγγ]", "label": "αεγδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγδδγγααωω]", "label": "βεαδγδβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ααγγωωγγγγααγγ]", "label": "ααααγγγγωωωωγγγγαααα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεγωγα]", "label": "δωγδεβ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεααγγααδδεεα", "label": "δδααγγααεε", "correct": false, "stop_reason": "length"}
+{"predict": "Final Answer: [βεγωεβ]", "label": "αεεεεγγγγεεεεδδδδγγγγααα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγεε]", "label": "εδωα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δωδεβ]", "label": "ωαγεγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ααββγγ]", "label": "αεωωγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεεεεεωωββεε]", "label": "ωωωωωωωωωωωωωωεεεεααααωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αββαγ]", "label": "ββεεεεββββδδδδββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββ]", "label": "αεαγω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γγωωεεααββααγγωωεεααββααγγωωεεααββαα]", "label": "δδδδεεεεωωωωββββααααββββδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γβ]", "label": "βωγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεδεγδ]", "label": "δεεγβε", "correct": false, "stop_reason": "stop"}
+{"predict": "[βγβγδε]", "label": "εγδαβα", "correct": false, "stop_reason": "stop"}
+{"predict": "[εωβε]", "label": "εβωγε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γαγε]", "label": "γγααγγεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βββββ]", "label": "εεββδδββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δωαεγ]", "label": "δωβεγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεαβ]", "label": "γγεεωωββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βωδβαω]", "label": "εβαγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "αβωβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βε]", "label": "εβωαω", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββεεεε]", "label": "γαεβ", "correct": false, "stop_reason": "stop"}
+{"predict": "[δγεβωω] → [δδγγεεββωωωω] → [δγεβω] → [δβγδεωβγδεω] → [βγδεωβγδεω] → [γδεωβγδεωδ] → [δεωβγδεωδγ] → [γδεωβγδεωδγ] → [γδεωβγδεωδγ]", "label": "γγγγδδδδδδδδωωωωωωωωααααααααεεεεεεεεγγγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δββε]", "label": "εγωγα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αεαδ]", "label": "εβωβγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεαα]", "label": "ααγγββββωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδδδδδ]", "label": "γδβδεδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "βββββββααααααααββββββββααααααααββββββββωωωωωωωωβ", "correct": false, "stop_reason": "stop"}
+{"predict": "[β]", "label": "γγααββδδββδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεωδεδ]", "label": "αβγωγε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβγβ]", "label": "εεγγααδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ωγωδδω] → [ωγωδδω] → [ωγωδδω] → [ωγωδδω] → [ωγωδδω] → [ωγωδδω] → [ωγωδδω] → [ωγωδδω] → [ωγωδδω] → [ωγωδδω]", "label": "ωωδδωωγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δωαβγ] → [ωαβγδ] → [αβγδω] → [βγδωα] → [γδωαβ] → [δωαβγδ] → [δωαβγδ] → [δωαβγδ] → [δωαβγδ] → [δωαβγδ]", "label": "ααααδδδδγγγγεεεεββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "[εγγεαε]", "label": "εαγεγε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγ]", "label": "γωγβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβαβ]", "label": "δδββββααααγγγγδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββδδεεγγεεββδδεεγγεε]", "label": "ββεεγγεεδδββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγεεδδωω]", "label": "γγεεααδδωωγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδγγδδααωω]", "label": "ααεεεεββββγγγγδδδδγγγγαα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεγδεγ]", "label": "γδωδαω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βββββ]", "label": "βεαγβα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββεεααγγεε]", "label": "ααωωδδββωωαα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεβ]", "label": "αεδεβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβγ]", "label": "εδγβγδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δε]", "label": "δεγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεδγ]", "label": "γδγω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγδδ]", "label": "εεεααααδδδδγγγγδδδδε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αβββββ]", "label": "εββααββααααε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγδε]", "label": "γβαδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγβεγ]", "label": "εδγαγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγαα]", "label": "εεεεββββδδδδααααεεεεδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββδδδ] → [δδβββ] → [βββδδδ] → [ββδδδβ] → [δδββδβ] → [δδββδδββββ] → [δββδδββββ] → [δββδββββ] → [ββδββββ] → [ββδββββ]", "label": "βδβ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ωωδδδδδδωωββ]", "label": "βωδωβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γγωωββεεββεεγγγγωωββεεββεεγγγγωωββεε]", "label": "γγεεεεεεεεββββββββεεεεεεεεββββββββωωωωωωωωγγγγγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγδδ]", "label": "δωαβαγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εαβγ]", "label": "εεααγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[βγδ]", "label": "αδδδδγγγγααα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδαεβδα", "label": "εεεεεεεααααααααδδδδδδδδββββββββδδδδδδδδε", "correct": false, "stop_reason": "length"}
+{"predict": "[δαδαγ] → [δαδαγ] → [δαδαγ] → [δαδαγ] → [δαδαγ] → [δαδαγ] → [δαδαγ] → [δαδαγ] → [δαδαγ]", "label": "γαδαδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγ]", "label": "δδωωαααα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβαβ]", "label": "δααδδββδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβγβ]", "label": "αωαδγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γβγ]", "label": "γδβγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγεε]", "label": "ααεεγγββαα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγ]", "label": "δεγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βββββ]", "label": "ββααββαα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δαββγ]", "label": "γδαωγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[αδω]", "label": "ββββββββββεεεεεεεεεεεεεεεεγγγγγγγγγγγγγγγγββββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββεεδδββωωααββεεδδββωωαα]", "label": "ββααωωββδδεεββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγωβε]", "label": "δεαωεγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βωγεαβ] → Reverse → [αβεγωβ] → Substitute → [εαωδεα] → Reverse → [αεδωαε] → Reverse → [εαωδεα] → Rotate → [αωδεαε] → Duplicate → [ααωωδδεεααεε] → Duplicate → [ααααωωωωδδδδεεεεααααεεεε] → Rotate → [ααααωωωωδδδδεεεεααααεεεε] → Rotate → [αααωωωωδδδδεεεεααααεεεεα]", "label": "ββωωωωδδδδεεεεααααααααββ", "correct": false, "stop_reason": "stop"}
+{"predict": "[γωβγδβ] → [γωβγδβ] → [γωβγδβ] → [γωβγδβ] → [γωβγδβ] → [γωβγδβ] → [γωβγδβ] → [γωβγδβ] → [γωβγδβ]", "label": "ααγγδδααεεδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγαεδδγαεδδγαεδδγαεδδγαεδ]", "label": "γδεα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββααεεωωδδ]", "label": "βαεωδβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβωγαβ]", "label": "ββωωγγααγγδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγ]", "label": "βδα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γεωδαβ]", "label": "ωδαβγε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγααδδεε]", "label": "δωγβαδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δαβγ]", "label": "γγγγδδδδααααδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[εεααωωδδδδ]", "label": "δδδδααωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγ]", "label": "γγββδδααγγαα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεω]", "label": "ωωεεεεγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεγγεεααββαα]", "label": "ωωββββααααββββωωωωδδδδωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββεαβγ] → Reverse → [γβαεββ] → Substitute → [δαγωαα] → Rotate → [αγωααδ] → Substitute → [γδωγγω] → Rotate → [δωγγωγ] → Deduplicate → [δωγγωγ] → Duplicate → [δδωωγγγγωωγγ] → Rotate → [δωωγγγγωωγγδ] → Deduplicate → [δωγγγωωγγδ]", "label": "αεβγβα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδγγδδωωδδδδδδδδ]", "label": "γεγδγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[εδωααδ] → [δααωδε] → [δδααααωωδδεε] → [δααααωωδδεε] → [δααααωωδδεε] → [ααααωωδδεεδ] → [ααααωωδδεεδδ] → [ααααωωδδεεδδδ] → [δδεεδδααααωω]", "label": "δδδδεεεεδδδδωωωωαααα", "correct": false, "stop_reason": "stop"}
+{"predict": "[α]", "label": "δβεγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβεβ]", "label": "ββωδε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεγ]", "label": "γβγωδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββεεωω]", "label": "εεεεεεεεααααααααγγγγγγγγααααααααγγγγγγγγωωωωωωωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββ]", "label": "βδβδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδδδδγ]", "label": "ωωωωωδδδδδδδδδδδδδδδδγγγγγγγγδδδδδδδδωωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βββ]", "label": "δδββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγεωα] → [αωεγδ] → [ωεγδα] → [εγδαω] → [γδαωε] → [εωαγδ] → [δγαωε] → [γδαωε] → [γδαωε] → [γδαωε]", "label": "εβγδω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εβγ]", "label": "δγεβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βαββε]", "label": "αβαω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεαααα]", "label": "γεα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδδδδδ]", "label": "γγεεεεγγγγδδδδββββωωωωγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγω]", "label": "δεβγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββδδεεγγδδββδδεεγγδδββδδεεγγδδ]", "label": "βδεγδβ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββγαε] → [εαγββ] → [εαγββ] → [εαγββ] → [εαγββ] → [αγββε] → [γββεα] → [ββεαγ] → [ββεαγ]", "label": "γβεα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεββεε]", "label": "ωωββεεεεωωγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[δαδβωω] → [ωωβδαδ] → [ωβδαδ] → [ωβδαδ] → [δβδαω] → [αωδβδ] → [ωδβδα] → [δβδαω] → [ωαδβδ]", "label": "αγβγε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεεεε]", "label": "γβαγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ααββεεγγωω]", "label": "ωγεβα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββββββββ]", "label": "γγββββααααγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δαγε]", "label": "ωδβγβε", "correct": false, "stop_reason": "stop"}
+{"predict": "[δγωαωδ] → [γδεβεγ] → [γδεβεγ] → [γδεβεγ] → [δεβεγγ] → [δεβεγ] → [δδεεββεεγγ] → [γγεεββεεδδ] → [δδεεββεεγγ]", "label": "δδεεββεεγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγεε] → [εεγαγ] → [γαγε", "label": "ωδβδ", "correct": false, "stop_reason": "length"}
+{"predict": "[δαωεωδ] → [γβεωεγ] → [δγεωεγ] → [δγεωεγ] → [γεωεγδ] → [εωεγδγ] → [ωεγδγε] → [εγδγεω] → [γδγεωε]", "label": "εωεβγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββεβγ]", "label": "γδδγγεεγγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδδδδδ]", "label": "γαγεββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γγββωωββααααγγββωωββαααα]", "label": "ωωββααγγββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αβββγβ]", "label": "βωαε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ααββγγ]", "label": "δδββωωδδββ", "correct": false, "stop_reason": "stop"}
+{"predict": "[βαγαωδ] → [δωαγαβ] → [ωαγαβδ] → [αγαβδω] → [γαβδωα] → [αβδωαγ] → [βδωαγα] → [δωαγαβ] → [ωαγαβδ]", "label": "δβαγαωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ωγγγβε]", "label": "γγγγααααδδδδδδδδδδδδεεεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "ωδωαα", "correct": false, "stop_reason": "stop"}
+{"predict": "[βγ]", "label": "εεεεγγγγααααδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δαδωωδ]", "label": "αδω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεδα]", "label": "εεββααδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εβαβγ]", "label": "αωβδεβ", "correct": false, "stop_reason": "stop"}
+{"predict": "[βγεβωγ] → [βγεβωγ] → [βγεβωγ] → [βγεβωγ] → [βγεβωγ] → [βγεβωγ] → [βγεβωγ] → [βγεβωγ] → [βγεβωγ]", "label": "ββγγγγωωωωββββεεεεγγγγββ", "correct": false, "stop_reason": "stop"}
+{"predict": "[δδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδεεδδωωδδωωδδε", "label": "εγεγωγ", "correct": false, "stop_reason": "length"}
+{"predict": "[βωγαδδ]", "label": "δδδδωωωωββββγγγγααααδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "δδεεααεεδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "αβωα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ααααα]", "label": "αωα", "correct": false, "stop_reason": "stop"}
+{"predict": "[βγαββε] → Deduplicate → [βγαββε] → Reverse → [εββαγβ] → Rotate → [ββαγβε] → Duplicate → [ββββααγγββεε] → Rotate → [ββββααγγββεε] → Deduplicate → [ββββααγγββεε] → Duplicate → [ββββββββααααγγγγββββεεεε] → Substitute → [ααββγγββεε] → Rotate → [αββγγββεεα]", "label": "αββδδααωωααα", "correct": false, "stop_reason": "stop"}
+{"predict": "[βδωγδω]", "label": "γγγγααααααααγγγγγγγγδδδδδδδδεεεεεεεεεεεεεεεεγγγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[γγεεββ]", "label": "βααααααααδδδδδδδδααααααααωωωωωωωωεεεεεεεεβββββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββββββ]", "label": "βββααααεεεεγγγγβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εε]", "label": "εω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγβε]", "label": "δδεεεεδδδδγγγγεεεεδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ααββγγ]", "label": "γεωβωγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αγδβωε]", "label": "δβωεαγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εβωεα]", "label": "βωαωεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βγγββγ]", "label": "ββββγγγγωωωωγγγγββββωωωω", "correct": false, "stop_reason": "stop"}
+{"predict": "[εδβδ]", "label": "δδββδδεε", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββββββ]", "label": "δβωδεβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγ]", "label": "γωαδγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "αωδβεβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βγωγα] → [γωγαβ] → [αβγωγ] → [γωγαβ] → [γωγαβ] → [γωγαβ] → [βγωγα] → [αβγωγ] → [ααββγγωωγγαα]", "label": "γγααββγγωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγδδ]", "label": "δεεδδγγββββδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[γ]", "label": "δδεεδδεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεγγε]", "label": "ββωωωωδδδδωωωωββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δαγαδε] → Reverse → [εδαγαδ] → Reverse → [δαγαδε] → Duplicate → [δδααγγααδδεε] → Substitute → [γγββεεββγγεε] → Reverse → [εεγγββεεββγγ] → Substitute → [εεγγββεεββγγ] → Substitute → [εεγγββεεββγγ] → Reverse → [γγββεεββγγεε]", "label": "γββδδββγγωωγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δωαγεβ]", "label": "γγγγωωωωδδδδββββεεεεββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβδβδ]", "label": "αγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεβδεγ]", "label": "εωδβωβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδββγγωω]", "label": "γγααδδεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εββεγδ]", "label": "ωγδωαεω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββααββωωεεββααββωωεεββααββωωε]", "label": "ββββββββααααααααεεεεεεεεωωωωωωωωαααααααα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βγδαβγ]", "label": "γγββββααααδδδδγγγγωωωωγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "δδβαεαε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αβγδω]", "label": "ααααωωωωββββδδδδγγγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βωεαγγ] → [γγαεωβ] → [βωεαγγ] → [ββωωεεααγγγγ] → [γγααεεββωω] → [γγγγααααεεεεββββωωωω] → [γγγγααααεεεεββββωωωωγγγγααααεεεεββββωωωω] → [ββωωεεααγγγγααααεεεεββββωωωωββωωεεααγγγγααααεεεεββββωωωω] → [εεωωββγγγγββββεεεεωωωωεεωωββγγγγββββεεεεωωωω]", "label": "δδδδδδδδδδδδδδδδββββββββωωωωωωωωεεεεεεεεαααααααα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδγγδδ]", "label": "δβδωδγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααα", "label": "γγγγωωωωωωωωββββββββγγγγ", "correct": false, "stop_reason": "length"}
+{"predict": "[ββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγγεεγγββεεωωγ", "label": "ωωεεααωωδδ", "correct": false, "stop_reason": "length"}
+{"predict": "Final Answer: [εγαδω] → Reverse → [ωδαγε] → Rotate → [δαγεω] → Substitute → [γβδβε] → Reverse → [εβδβγ] → Substitute → [ωαγαδ] → Rotate → [αγαδω] → Deduplicate → [αγαδω] → Deduplicate → [αγαδω] → Deduplicate → [αγαδω]", "label": "εγαδω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γγγδωω] → Rotate → [γγδωωγ] → Reverse → [γωωδγγ] → Substitute → [δεεγδδ] → Duplicate → [δδεεγγδδεεγγ] → Deduplicate → [δεγδεγ] → Substitute → [γωδγωδ] → Duplicate → [γγωωδδγγωωδδ] → Substitute → [δεγγεεδδγγεεδδ]", "label": "δδδδεεεεγγγγδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βγεβεα]", "label": "γγωωββεεωωαα", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββδβαβ]", "label": "βαβδβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βγγγγ]", "label": "γγδα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεε]", "label": "εεεεεεεεεεεεεεεεδδδδδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεββαβ]", "label": "αααββωωδδεεα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "γγγγωωωωββββααααεεεε", "correct": false, "stop_reason": "stop"}
+{"predict": "[ααεεδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδααδδα", "label": "εεδαδ", "correct": false, "stop_reason": "length"}
+{"predict": "[ββγγααωωωωβββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββ", "label": "ββββδδδδδδδδββββββββεεεεεεεεεεεεεεεεααααααααββββ", "correct": false, "stop_reason": "length"}
+{"predict": "Final Answer: [δββααε]", "label": "εδωβ", "correct": false, "stop_reason": "stop"}
+{"predict": "[αβγδ]", "label": "αδαγε", "correct": false, "stop_reason": "stop"}
+{"predict": "[αααγω]", "label": "ββεεδδεε", "correct": false, "stop_reason": "stop"}
+{"predict": "[εεωδδγ] → [εεωδδγ] → [εεωδδγ] → [εεωδδγ] → [εεωδδγ] → [εεωδδγ] → [εεωδδγ] → [εεωδδγ] → [εεωδδγ]", "label": "γδωε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγεε]", "label": "γγγγωωωωγγγγωωωωββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγγε]", "label": "ωδα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εγαε]", "label": "εαγε", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββααεε]", "label": "εεααββωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδεεωωεε]", "label": "ωδεδε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "ααααααααββββδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "ββββββββεεεεεεεεββββββββδδδδδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[βδγβδ] → [αγγαγ] → [αγαγ] → [γαγ] → [γαγβ] → [γαγββ] → [γαγββ] → [βγαγβ] → [ββγγαγβ]", "label": "ββδδββγγδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεββγ]", "label": "ωωδδεεγγδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[βεωεγα]", "label": "βωαγε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εαββγ]", "label": "ωβωε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεγωα]", "label": "δεβω", "correct": false, "stop_reason": "stop"}
+{"predict": "[δδεεωωωωββωω] → [δεωωβωδεωωβω] → [ωβωδεωδεω] → [ωβωδεωδεω] → [ωβωδεωδεω] → [βωδεωδεω] → [ωδεωδεωβ] → [δεωδεωβω] → [εωδεωβωδ]", "label": "ωγεαε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δε]", "label": "γωγβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγε]", "label": "ωγαωγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [β]", "label": "αωαγδε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδγγδδ]", "label": "γγδδεεδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[δδδδααεε]", "label": "ωβγω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγεα]", "label": "βωδαε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βγεβγ]", "label": "αγαδε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδεεδδααδδ]", "label": "εεδδδδααδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ααββγγ]", "label": "δδββγγαα", "correct": false, "stop_reason": "stop"}
+{"predict": "[βεβεδ]", "label": "δγδβγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[βεωεγω]", "label": "βωεγω", "correct": false, "stop_reason": "stop"}
+{"predict": "[εδβωεγ]", "label": "εεδδδδββββωωωωεεεεγγγγεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγα]", "label": "ββββδδδδδδδδεεεεεεεεββββββββααααααααββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ε]", "label": "γγωωδδεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "ααωωααδδααδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δε]", "label": "αγεδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεγεγε]", "label": "εδδγγεεγγε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβεγβ]", "label": "ωωωωααααγγγγααααωωωωεεεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεγ]", "label": "ωαδεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αβγ]", "label": "γαγαω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δωω]", "label": "γεβε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βββββ]", "label": "ααγγωωγγββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεεαβε]", "label": "εδβεω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αααααα]", "label": "δβεβ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ααββγγδδδδααωω]", "label": "εεααδδγγββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γγδδαα]", "label": "γδδγγααδδααγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[εεεεεε]", "label": "εωγδβω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγεε]", "label": "γβεαγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[δααωωω]", "label": "ωαδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγδδ]", "label": "αβαγδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβ]", "label": "βδγεβγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβδαβ]", "label": "γεαγβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ααββγγ]", "label": "βγδε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβαβε]", "label": "βδεαω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εβαβ]", "label": "αεωε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βγδ]", "label": "δγβδγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "βαβωαβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γγδαβω] → [γδαβωγ] → [ωβαδγ] → [δαβωγ] → [γωβαδ] → [ωβαδγ] → [γδαβω] → [ωβαδγ] → [γδαβω]", "label": "αβωγδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγ]", "label": "εβγδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γαδγγα] → [γαδγγα] → [γαδγγα] → [γαδγγαγαδγγα] → [γαδγγαγαδγγαγαδγγα] → [γαδγγαγαδγγαγαδγγαγαδγγα] → [γαδγγαγαδγγαγαδγγα] → [δβγδδβδβγδδβδβγδδβ] → [δβγδδβδβγδδβδβγδδβ]", "label": "δβγδβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "αβαε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "αγβγβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγαα]", "label": "ααγγααββ", "correct": false, "stop_reason": "stop"}
+{"predict": "[γωδα]", "label": "ααααγγγγωωωωδδδδωωωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεεγ]", "label": "ωωωωωωδδδδββββωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεγδεγ]", "label": "ααεεγγδδωωεεαα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [β]", "label": "αβεβεα", "correct": false, "stop_reason": "stop"}
+{"predict": "[εαεγαω] → [εαεγαω] → [ωαγεαε] → [ωαγεαε] → [εωδγεα] → [εωδγεα] → [εεωωδδγγεα] → [εωδγεα] → [αεγδωε] → [αεγδωε]", "label": "εωωωωββββωωωωδδδδββββεεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεααεεωωαα]", "label": "ωωββωωββεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αβγ]", "label": "δδααεεδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγδδ]", "label": "δδδδδδγγγγββββββββααααδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβωωω]", "label": "εεαγε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεβε]", "label": "εεδδββεεββωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ααββββγγ]", "label": "βεω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βββ]", "label": "βαωβε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγαδβ]", "label": "ββγγααδδαα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεεεεε]", "label": "εωδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εε]", "label": "ωδβω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αβδωεω]", "label": "εεεεγγγγααααωωωωεεεεββββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γγεβεβ]", "label": "αεδβεβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγωωααββγγ]", "label": "βεδαδα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ααββγγ]", "label": "βγβωβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "αωεαω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβγβα]", "label": "ββγγδδεεαα", "correct": false, "stop_reason": "stop"}
+{"predict": "[ωωγαω] → Rotate → [ωγαωω] → Substitute → [εεβεε] → Rotate → [εβεεε] → Deduplicate → [εβε] → Deduplicate → [εβε] → Substitute → [ωαω] → Reverse → [ωαω] → Duplicate → [ωωααωω] → Deduplicate → [ωωααωω]", "label": "ωαγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββ]", "label": "αωαβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αβββββββ]", "label": "ββββεεεεαααα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ααββγγεεδδ]", "label": "ωωωωεεεεββββεεεεαααααααα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δωβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβεγγβε", "label": "ββεεεεγγγγδδδδωωωωββ", "correct": false, "stop_reason": "length"}
+{"predict": "Final Answer: [ββγγδδ]", "label": "δδγγωωωωαα", "correct": false, "stop_reason": "stop"}
+{"predict": "[βδγαγβ]", "label": "ωδβγαω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εγβεω]", "label": "εωεβγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[εγ]", "label": "ωωεεγγδδωω", "correct": false, "stop_reason": "stop"}
+{"predict": "[ααββγγ]", "label": "δαδγβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δ]", "label": "γω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεγγδ] → [εγγδε] → [γγδεε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε] → [δεεγ] → [εεγδ] → [εγδε] → [γδεε", "label": "γωδ", "correct": false, "stop_reason": "length"}
+{"predict": "[ε]", "label": "ωβγωε", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββεεββααδδδδ] → [βεβαδδ] → [ββεεββααδδδδ] → [βεβαδδ] → [βεβαδδ] → [βεβαδδ] → [βεβαδδ] → [βεβαδδ] → [βεβαδδ] → [βεβαδδ]", "label": "εβαδβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βγδβγ]", "label": "γδαγβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δωδγδ] → [δωδγδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδωδ] → [δγδω", "label": "δδγγεεγγ", "correct": false, "stop_reason": "length"}
+{"predict": "Final Answer: [γδγδε]", "label": "δγδγω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αββγβω]", "label": "ωβωβεα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεωεαε]", "label": "βεωγω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββ]", "label": "αβγωγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγδδ]", "label": "γγγγααααααααδδδδδδδδββββββββγγγγγγγγααααααααγγγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγεεωω]", "label": "δεαεω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γωδδαα] → [γωδδαα] → [ααδδωγ] → [ααδδωγ] → [αδδωγα] → [δωγααδ] → [δωγααδδωγααδ] → [δωγααδδωγααδδωγααδ] → [δωγααδδωγααδ]", "label": "εδβγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεβω]", "label": "ααωωααεε", "correct": false, "stop_reason": "stop"}
+{"predict": "[εεααδδωωγγωω]", "label": "ωωεεααδδωωγγωω", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββεεδδεεββ]", "label": "εεβεδωδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεβε]", "label": "γωβα", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββεεωωββδδ] → [ββββεεεεωωωωββββδδδδ] → [ββββββββεεεεεεεεωωωωωωωωββββββββδδδδδδδδ] → [ββββββββεεεεεεεεωωωωωωωωββββββββδδδδδδδδ] → [ββββββββεεεεεεεεωωωωωωωωββββββββδδδδδδδδ] → [ββββββββεεεεεεεεωωωωωωωωββββββββδδδδδδδδ] → [ββββββββεεεεεεεεωωωωωωωωββββββββδδδδδδδδ] → [ββββββββεεεεεεεεωωωωωωωωββββββββδδδδδδδδ] → [ββββββββεεεεεεεεωωωωωωωωββββββββδδδδδδδδ]", "label": "ωωααααεεεεββββααααγγγγωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "εωαωα", "correct": false, "stop_reason": "stop"}
+{"predict": "[εεδδωωωωωω]", "label": "εωαωδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δαβγε]", "label": "γβεγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεαδω]", "label": "αεεγγββωωα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεεδ]", "label": "εεεεεεεεααααδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββ]", "label": "εωεα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "γβδα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βεδβ]", "label": "δεδβα", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββααδδ]", "label": "γβαγε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δεβεγ]", "label": "εωωγγααγγε", "correct": false, "stop_reason": "stop"}
+{"predict": "[ααεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγγεεββγ", "label": "ωβωαδεε", "correct": false, "stop_reason": "length"}
+{"predict": "Final Answer: [ββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββββ", "label": "εεεεδδδδββββωωωωββββεεεε", "correct": false, "stop_reason": "length"}
+{"predict": "Final Answer: [βεβεβα]", "label": "εεααωωεεββαα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αβββββ]", "label": "βδβεα", "correct": false, "stop_reason": "stop"}
+{"predict": "[γβδγγγ] → [γγββδδγγγγ] → [γβδγγγ] → [γβδγγγ] → [γβδγγγ] → [βδγγγγ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [γγγγγδ] → [δγγγγγ] → [", "label": "ββγγδδ", "correct": false, "stop_reason": "length"}
+{"predict": "Final Answer: [δδβββ]", "label": "βδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εωω]", "label": "ωωωεεεεωωωωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγααββ]", "label": "δαβεδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγβε]", "label": "αδαωβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εββεγ]", "label": "δββεεγγεεββδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[βγδ]", "label": "αγδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγεε]", "label": "ωγβεω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββ]", "label": "γγγγββββααααωωωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γβεβδ]", "label": "δδδββεεγγδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[αβγδε]", "label": "δαγα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεγαωα]", "label": "ωαγεα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δβγδ]", "label": "δδββββδδδδγγγγδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[δδωωδδγγωωεε]", "label": "εδδδδωωωωδδδδγγγγωωωωεεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βγε]", "label": "εδβγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γβγ]", "label": "δαγδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δααδ]", "label": "βεγβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββδδωωδδδδωωββββδδδδωω]", "label": "εεεεααααααααγγγγγγγγεεεεεεεεγγγγγγγγγγγγγγγγεεεε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεγγδδ]", "label": "εγεδωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββγγδδ]", "label": "δαδωαγδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [γγγ]", "label": "γωα", "correct": false, "stop_reason": "stop"}
+{"predict": "[βδεω]", "label": "εωγαγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδααααωωγγγγ]", "label": "δδδδγγγγγγγγββββββββββββββββεεεεεεεεδδδδδδδδδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββααγγββγγωω]", "label": "αβδαδεα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δε]", "label": "γγδδωωββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βαβαβγ]", "label": "αβαωδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [βαγ]", "label": "δβαδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[βεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβεβεαωωδβ", "label": "ωδβεαω", "correct": false, "stop_reason": "length"}
+{"predict": "Final Answer: [ββεεγγααεεββ]", "label": "γαεβε", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεδδδδγγγγδδδδεε]", "label": "δδγγεεδδεεδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [εεγγεεωωδδ]", "label": "ωδωεγ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [αβγδε]", "label": "ωεβ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δ]", "label": "δαωα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ααββγγααββγγ]", "label": "βωωββδδβββ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δγδγγ]", "label": "γγγγγγγγδδδδδδδδγγγγγγγγδδδδδδδδδδδδδδδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [ββββββ]", "label": "βαδαβα", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δωαβγ]", "label": "δδββγγααωω", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [β]", "label": "αγω", "correct": false, "stop_reason": "stop"}
+{"predict": "[ββγγεε] → [ββγγεεββ] → [ββγγεεββββ] → [βγεεββ] → [βγεεβγεε] → [γεεβγεεβ] → [εεβγεεβγ] → [γεεβγεεβ] → [βγεεβγεε]", "label": "αγωβ", "correct": false, "stop_reason": "stop"}
+{"predict": "[εεεεεε]", "label": "εεααωωεεγγδδ", "correct": false, "stop_reason": "stop"}
+{"predict": "Final Answer: [δδγγωω]", "label": "γωδγδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[βαεδβε]", "label": "εεεεγγγγδδδδεεεεααααγγγγ", "correct": false, "stop_reason": "stop"}
+{"predict": "[δεγεδ] → [δεγεδ] → [δεγεδ] → [δεγεδ] → [δεγεδ] → [δεγεδ] → [δεγεδ] → [δεγεδ] → [δεγεδ]", "label": "εγδεδ", "correct": false, "stop_reason": "stop"}
+{"predict": "[δεγεω]", "label": "εγωδ", "correct": false, "stop_reason": "stop"}
