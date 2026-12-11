@@ -1,0 +1,16 @@
+[project]
+name = "cotood-spindle"
+version = "0.1.0"
+description = "Reproduction of CoT-OOD (arXiv:2611.06438) Table 1 with multi-LoRA training on Modal Spindle"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "modal-spindle",
+    "jinja2>=3.1",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+modal-spindle = { git = "https://github.com/modal-projects/spindle.git", rev = "v0.1.10" }
